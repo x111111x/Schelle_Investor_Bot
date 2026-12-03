@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T17:35:23.996894Z",
+  "generated_at": "2026-12-03T21:42:36.636486Z",
   "initial_capital": 50000.0,
   "snapshots": [
     {
@@ -1192,7 +1192,7 @@
     },
     {
       "date": "2026-06-29",
-      "total_value": 54530.34,
+      "total_value": 54530.35,
       "return_pct": 9.06,
       "spy_return": 11.05,
       "alpha": -1.99
@@ -1402,7 +1402,7 @@
     },
     {
       "date": "2026-07-29",
-      "total_value": 56284.85,
+      "total_value": 56284.86,
       "return_pct": 12.57,
       "spy_return": 9.32,
       "alpha": 3.25
@@ -2284,20 +2284,27 @@
     },
     {
       "date": "2026-12-02",
-      "total_value": 56710.87,
-      "return_pct": 13.42,
-      "spy_return": 11.04,
-      "alpha": 2.38
+      "total_value": 57003.32,
+      "return_pct": 14.01,
+      "spy_return": 11.01,
+      "alpha": 3.0
+    },
+    {
+      "date": "2026-12-03",
+      "total_value": 57003.32,
+      "return_pct": 14.01,
+      "spy_return": 11.01,
+      "alpha": 3.0
     }
   ],
   "kpis": {
     "start_date": "2026-03-17",
-    "end_date": "2026-12-02",
+    "end_date": "2026-12-03",
     "initial_capital": 50000.0,
-    "current_value": 56710.87,
-    "total_return_pct": 13.42,
-    "spy_return_pct": 11.04,
-    "alpha_pct": 2.38,
+    "current_value": 57003.32,
+    "total_return_pct": 14.01,
+    "spy_return_pct": 11.01,
+    "alpha_pct": 3.0,
     "total_trades": 9,
     "closed_trades": 0,
     "win_rate": 0,
@@ -2309,74 +2316,74 @@
         "company_name": "Microsoft Corporation",
         "shares": 13,
         "avg_cost": 381.85,
-        "current_price": 475.4599914550781,
-        "pct_change": 24.51
+        "current_price": 476.5400085449219,
+        "pct_change": 24.8
       },
       {
         "ticker": "UNH",
         "company_name": "UnitedHealth Group Incorporated",
         "shares": 18,
         "avg_cost": 275.59,
-        "current_price": 350.6000061035156,
-        "pct_change": 27.22
+        "current_price": 359.25,
+        "pct_change": 30.36
       },
       {
         "ticker": "SAP",
         "company_name": "SAP  SE",
         "shares": 28,
         "avg_cost": 175.8,
-        "current_price": 205.5399932861328,
-        "pct_change": 16.92
+        "current_price": 205.44000244140625,
+        "pct_change": 16.86
       },
       {
         "ticker": "META",
         "company_name": "Meta Platforms, Inc.",
         "shares": 8,
         "avg_cost": 593.66,
-        "current_price": 647.969970703125,
-        "pct_change": 9.15
+        "current_price": 646.2999877929688,
+        "pct_change": 8.87
       },
       {
         "ticker": "TSM",
         "company_name": "Taiwan Semiconductor Manufactur",
         "shares": 15,
         "avg_cost": 329.24,
-        "current_price": 378.32000732421875,
-        "pct_change": 14.91
+        "current_price": 370.6099853515625,
+        "pct_change": 12.57
       },
       {
         "ticker": "V",
         "company_name": "Visa Inc.",
         "shares": 16,
         "avg_cost": 301.62,
-        "current_price": 424.9700012207031,
-        "pct_change": 40.9
+        "current_price": 433.1099853515625,
+        "pct_change": 43.59
       },
       {
         "ticker": "NVO",
         "company_name": "Novo Nordisk A/S",
         "shares": 136,
         "avg_cost": 36.53,
-        "current_price": 40.779998779296875,
-        "pct_change": 11.63
+        "current_price": 41.209999084472656,
+        "pct_change": 12.81
       },
       {
         "ticker": "PG",
         "company_name": "Procter & Gamble Company (The)",
         "shares": 34,
         "avg_cost": 144.28,
-        "current_price": 172.02000427246094,
-        "pct_change": 19.23
+        "current_price": 174.32000732421875,
+        "pct_change": 20.82
       },
       {
         "ticker": "BABA",
         "company_name": "Alibaba Group Holding Limited",
         "shares": 40,
         "avg_cost": 122.41,
-        "current_price": 88.55000305175781,
-        "pct_change": -27.66
+        "current_price": 88.23999786376953,
+        "pct_change": -27.91
       }
     ],
-    "days_active": 260
+    "days_active": 261
   }
 }
