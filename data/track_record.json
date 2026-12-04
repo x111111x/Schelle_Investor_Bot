@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:42:36.636486Z",
+  "generated_at": "2026-12-04T11:13:34.194298Z",
   "initial_capital": 50000.0,
   "snapshots": [
     {
@@ -625,7 +625,7 @@
     },
     {
       "date": "2026-04-09",
-      "total_value": 51023.0,
+      "total_value": 51022.99,
       "return_pct": 2.05,
       "spy_return": 1.64,
       "alpha": 0.41
@@ -1003,7 +1003,7 @@
     },
     {
       "date": "2026-06-02",
-      "total_value": 55817.63,
+      "total_value": 55817.64,
       "return_pct": 11.64,
       "spy_return": 13.54,
       "alpha": -1.9
@@ -1192,7 +1192,7 @@
     },
     {
       "date": "2026-06-29",
-      "total_value": 54530.35,
+      "total_value": 54530.34,
       "return_pct": 9.06,
       "spy_return": 11.05,
       "alpha": -1.99
@@ -2291,20 +2291,27 @@
     },
     {
       "date": "2026-12-03",
-      "total_value": 57003.32,
-      "return_pct": 14.01,
-      "spy_return": 11.01,
-      "alpha": 3.0
+      "total_value": 56783.11,
+      "return_pct": 13.57,
+      "spy_return": 11.06,
+      "alpha": 2.51
+    },
+    {
+      "date": "2026-12-04",
+      "total_value": 56783.11,
+      "return_pct": 13.57,
+      "spy_return": 11.06,
+      "alpha": 2.51
     }
   ],
   "kpis": {
     "start_date": "2026-03-17",
-    "end_date": "2026-12-03",
+    "end_date": "2026-12-04",
     "initial_capital": 50000.0,
-    "current_value": 57003.32,
-    "total_return_pct": 14.01,
-    "spy_return_pct": 11.01,
-    "alpha_pct": 3.0,
+    "current_value": 56783.11,
+    "total_return_pct": 13.57,
+    "spy_return_pct": 11.06,
+    "alpha_pct": 2.51,
     "total_trades": 9,
     "closed_trades": 0,
     "win_rate": 0,
@@ -2316,74 +2323,74 @@
         "company_name": "Microsoft Corporation",
         "shares": 13,
         "avg_cost": 381.85,
-        "current_price": 476.5400085449219,
-        "pct_change": 24.8
+        "current_price": 467.1099853515625,
+        "pct_change": 22.33
       },
       {
         "ticker": "UNH",
         "company_name": "UnitedHealth Group Incorporated",
         "shares": 18,
         "avg_cost": 275.59,
-        "current_price": 359.25,
-        "pct_change": 30.36
+        "current_price": 362.9700012207031,
+        "pct_change": 31.71
       },
       {
         "ticker": "SAP",
         "company_name": "SAP  SE",
         "shares": 28,
         "avg_cost": 175.8,
-        "current_price": 205.44000244140625,
-        "pct_change": 16.86
+        "current_price": 202.1999969482422,
+        "pct_change": 15.02
       },
       {
         "ticker": "META",
         "company_name": "Meta Platforms, Inc.",
         "shares": 8,
         "avg_cost": 593.66,
-        "current_price": 646.2999877929688,
-        "pct_change": 8.87
+        "current_price": 627.510009765625,
+        "pct_change": 5.7
       },
       {
         "ticker": "TSM",
         "company_name": "Taiwan Semiconductor Manufactur",
         "shares": 15,
         "avg_cost": 329.24,
-        "current_price": 370.6099853515625,
-        "pct_change": 12.57
+        "current_price": 376.04998779296875,
+        "pct_change": 14.22
       },
       {
         "ticker": "V",
         "company_name": "Visa Inc.",
         "shares": 16,
         "avg_cost": 301.62,
-        "current_price": 433.1099853515625,
-        "pct_change": 43.59
+        "current_price": 430.3299865722656,
+        "pct_change": 42.67
       },
       {
         "ticker": "NVO",
         "company_name": "Novo Nordisk A/S",
         "shares": 136,
         "avg_cost": 36.53,
-        "current_price": 41.209999084472656,
-        "pct_change": 12.81
+        "current_price": 41.58000183105469,
+        "pct_change": 13.82
       },
       {
         "ticker": "PG",
         "company_name": "Procter & Gamble Company (The)",
         "shares": 34,
         "avg_cost": 144.28,
-        "current_price": 174.32000732421875,
-        "pct_change": 20.82
+        "current_price": 175.14999389648438,
+        "pct_change": 21.4
       },
       {
         "ticker": "BABA",
         "company_name": "Alibaba Group Holding Limited",
         "shares": 40,
         "avg_cost": 122.41,
-        "current_price": 88.23999786376953,
-        "pct_change": -27.91
+        "current_price": 87.26000213623047,
+        "pct_change": -28.71
       }
     ],
-    "days_active": 261
+    "days_active": 262
   }
 }
