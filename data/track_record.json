@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:13:34.194298Z",
+  "generated_at": "2026-12-05T03:47:18.731095Z",
   "initial_capital": 50000.0,
   "snapshots": [
     {
@@ -1003,7 +1003,7 @@
     },
     {
       "date": "2026-06-02",
-      "total_value": 55817.64,
+      "total_value": 55817.63,
       "return_pct": 11.64,
       "spy_return": 13.54,
       "alpha": -1.9
@@ -2298,20 +2298,27 @@
     },
     {
       "date": "2026-12-04",
-      "total_value": 56783.11,
-      "return_pct": 13.57,
-      "spy_return": 11.06,
-      "alpha": 2.51
+      "total_value": 56242.56,
+      "return_pct": 12.49,
+      "spy_return": 9.39,
+      "alpha": 3.1
+    },
+    {
+      "date": "2026-12-05",
+      "total_value": 56242.56,
+      "return_pct": 12.49,
+      "spy_return": 9.39,
+      "alpha": 3.1
     }
   ],
   "kpis": {
     "start_date": "2026-03-17",
-    "end_date": "2026-12-04",
+    "end_date": "2026-12-05",
     "initial_capital": 50000.0,
-    "current_value": 56783.11,
-    "total_return_pct": 13.57,
-    "spy_return_pct": 11.06,
-    "alpha_pct": 2.51,
+    "current_value": 56242.56,
+    "total_return_pct": 12.49,
+    "spy_return_pct": 9.39,
+    "alpha_pct": 3.1,
     "total_trades": 9,
     "closed_trades": 0,
     "win_rate": 0,
@@ -2323,74 +2330,74 @@
         "company_name": "Microsoft Corporation",
         "shares": 13,
         "avg_cost": 381.85,
-        "current_price": 467.1099853515625,
-        "pct_change": 22.33
+        "current_price": 450.0,
+        "pct_change": 17.85
       },
       {
         "ticker": "UNH",
         "company_name": "UnitedHealth Group Incorporated",
         "shares": 18,
         "avg_cost": 275.59,
-        "current_price": 362.9700012207031,
-        "pct_change": 31.71
+        "current_price": 362.1600036621094,
+        "pct_change": 31.41
       },
       {
         "ticker": "SAP",
         "company_name": "SAP  SE",
         "shares": 28,
         "avg_cost": 175.8,
-        "current_price": 202.1999969482422,
-        "pct_change": 15.02
+        "current_price": 204.4600067138672,
+        "pct_change": 16.3
       },
       {
         "ticker": "META",
         "company_name": "Meta Platforms, Inc.",
         "shares": 8,
         "avg_cost": 593.66,
-        "current_price": 627.510009765625,
-        "pct_change": 5.7
+        "current_price": 625.7000122070312,
+        "pct_change": 5.4
       },
       {
         "ticker": "TSM",
         "company_name": "Taiwan Semiconductor Manufactur",
         "shares": 15,
         "avg_cost": 329.24,
-        "current_price": 376.04998779296875,
-        "pct_change": 14.22
+        "current_price": 358.4100036621094,
+        "pct_change": 8.86
       },
       {
         "ticker": "V",
         "company_name": "Visa Inc.",
         "shares": 16,
         "avg_cost": 301.62,
-        "current_price": 430.3299865722656,
-        "pct_change": 42.67
+        "current_price": 430.9700012207031,
+        "pct_change": 42.89
       },
       {
         "ticker": "NVO",
         "company_name": "Novo Nordisk A/S",
         "shares": 136,
         "avg_cost": 36.53,
-        "current_price": 41.58000183105469,
-        "pct_change": 13.82
+        "current_price": 41.22999954223633,
+        "pct_change": 12.87
       },
       {
         "ticker": "PG",
         "company_name": "Procter & Gamble Company (The)",
         "shares": 34,
         "avg_cost": 144.28,
-        "current_price": 175.14999389648438,
-        "pct_change": 21.4
+        "current_price": 175.8800048828125,
+        "pct_change": 21.9
       },
       {
         "ticker": "BABA",
         "company_name": "Alibaba Group Holding Limited",
         "shares": 40,
         "avg_cost": 122.41,
-        "current_price": 87.26000213623047,
-        "pct_change": -28.71
+        "current_price": 85.37999725341797,
+        "pct_change": -30.25
       }
     ],
-    "days_active": 262
+    "days_active": 263
   }
 }
