@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:47:18.731095Z",
+  "generated_at": "2026-12-06T03:21:36.566443Z",
   "initial_capital": 50000.0,
   "snapshots": [
     {
@@ -674,7 +674,7 @@
     },
     {
       "date": "2026-04-16",
-      "total_value": 53403.45,
+      "total_value": 53403.44,
       "return_pct": 6.81,
       "spy_return": 4.89,
       "alpha": 1.92
@@ -905,7 +905,7 @@
     },
     {
       "date": "2026-05-19",
-      "total_value": 55184.46,
+      "total_value": 55184.45,
       "return_pct": 10.37,
       "spy_return": 9.68,
       "alpha": 0.69
@@ -1003,7 +1003,7 @@
     },
     {
       "date": "2026-06-02",
-      "total_value": 55817.63,
+      "total_value": 55817.64,
       "return_pct": 11.64,
       "spy_return": 13.54,
       "alpha": -1.9
@@ -2309,11 +2309,18 @@
       "return_pct": 12.49,
       "spy_return": 9.39,
       "alpha": 3.1
+    },
+    {
+      "date": "2026-12-06",
+      "total_value": 56242.56,
+      "return_pct": 12.49,
+      "spy_return": 9.39,
+      "alpha": 3.1
     }
   ],
   "kpis": {
     "start_date": "2026-03-17",
-    "end_date": "2026-12-05",
+    "end_date": "2026-12-06",
     "initial_capital": 50000.0,
     "current_value": 56242.56,
     "total_return_pct": 12.49,
@@ -2398,6 +2405,6 @@
         "pct_change": -30.25
       }
     ],
-    "days_active": 263
+    "days_active": 264
   }
 }
