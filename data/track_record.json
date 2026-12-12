@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:45:15.161684Z",
+  "generated_at": "2026-12-12T12:03:46.509891Z",
   "initial_capital": 50000.0,
   "snapshots": [
     {
@@ -520,7 +520,7 @@
     },
     {
       "date": "2026-03-25",
-      "total_value": 49513.41,
+      "total_value": 49513.42,
       "return_pct": -0.97,
       "spy_return": -1.82,
       "alpha": 0.85
@@ -674,35 +674,35 @@
     },
     {
       "date": "2026-04-16",
-      "total_value": 53350.55,
+      "total_value": 53350.56,
       "return_pct": 6.7,
       "spy_return": 4.89,
       "alpha": 1.81
     },
     {
       "date": "2026-04-17",
-      "total_value": 54031.74,
+      "total_value": 54031.75,
       "return_pct": 8.06,
       "spy_return": 6.16,
       "alpha": 1.9
     },
     {
       "date": "2026-04-18",
-      "total_value": 54031.74,
+      "total_value": 54031.75,
       "return_pct": 8.06,
       "spy_return": 6.16,
       "alpha": 1.9
     },
     {
       "date": "2026-04-19",
-      "total_value": 54031.74,
+      "total_value": 54031.75,
       "return_pct": 8.06,
       "spy_return": 6.16,
       "alpha": 1.9
     },
     {
       "date": "2026-04-20",
-      "total_value": 53511.87,
+      "total_value": 53511.88,
       "return_pct": 7.02,
       "spy_return": 5.94,
       "alpha": 1.08
@@ -954,7 +954,7 @@
     },
     {
       "date": "2026-05-26",
-      "total_value": 54909.89,
+      "total_value": 54909.88,
       "return_pct": 9.82,
       "spy_return": 12.2,
       "alpha": -2.38
@@ -1094,7 +1094,7 @@
     },
     {
       "date": "2026-06-15",
-      "total_value": 54886.75,
+      "total_value": 54886.76,
       "return_pct": 9.77,
       "spy_return": 12.84,
       "alpha": -3.07
@@ -1192,7 +1192,7 @@
     },
     {
       "date": "2026-06-29",
-      "total_value": 54461.1,
+      "total_value": 54461.09,
       "return_pct": 8.92,
       "spy_return": 11.05,
       "alpha": -2.13
@@ -1458,7 +1458,7 @@
     },
     {
       "date": "2026-08-06",
-      "total_value": 58175.57,
+      "total_value": 58175.56,
       "return_pct": 16.35,
       "spy_return": 15.18,
       "alpha": 1.17
@@ -2347,20 +2347,27 @@
     },
     {
       "date": "2026-12-11",
-      "total_value": 55200.85,
-      "return_pct": 10.4,
-      "spy_return": 5.7,
-      "alpha": 4.7
+      "total_value": 55476.05,
+      "return_pct": 10.95,
+      "spy_return": 5.96,
+      "alpha": 4.99
+    },
+    {
+      "date": "2026-12-12",
+      "total_value": 55476.05,
+      "return_pct": 10.95,
+      "spy_return": 5.96,
+      "alpha": 4.99
     }
   ],
   "kpis": {
     "start_date": "2026-03-17",
-    "end_date": "2026-12-11",
+    "end_date": "2026-12-12",
     "initial_capital": 50000.0,
-    "current_value": 55200.85,
-    "total_return_pct": 10.4,
-    "spy_return_pct": 5.7,
-    "alpha_pct": 4.7,
+    "current_value": 55476.05,
+    "total_return_pct": 10.95,
+    "spy_return_pct": 5.96,
+    "alpha_pct": 4.99,
     "total_trades": 9,
     "closed_trades": 0,
     "win_rate": 0,
@@ -2372,74 +2379,74 @@
         "company_name": "Microsoft Corporation",
         "shares": 13,
         "avg_cost": 381.85,
-        "current_price": 441.6000061035156,
-        "pct_change": 15.65
+        "current_price": 439.9100036621094,
+        "pct_change": 15.2
       },
       {
         "ticker": "UNH",
         "company_name": "UnitedHealth Group Incorporated",
         "shares": 18,
         "avg_cost": 275.59,
-        "current_price": 346.0199890136719,
-        "pct_change": 25.56
+        "current_price": 341.69000244140625,
+        "pct_change": 23.98
       },
       {
         "ticker": "SAP",
         "company_name": "SAP  SE",
         "shares": 28,
         "avg_cost": 175.8,
-        "current_price": 199.27999877929688,
-        "pct_change": 13.36
+        "current_price": 196.42999267578125,
+        "pct_change": 11.73
       },
       {
         "ticker": "META",
         "company_name": "Meta Platforms, Inc.",
         "shares": 8,
         "avg_cost": 593.66,
-        "current_price": 649.3400268554688,
-        "pct_change": 9.38
+        "current_price": 687.3400268554688,
+        "pct_change": 15.78
       },
       {
         "ticker": "TSM",
         "company_name": "Taiwan Semiconductor Manufactur",
         "shares": 15,
         "avg_cost": 329.24,
-        "current_price": 324.260009765625,
-        "pct_change": -1.51
+        "current_price": 330.9700012207031,
+        "pct_change": 0.53
       },
       {
         "ticker": "V",
         "company_name": "Visa Inc.",
         "shares": 16,
         "avg_cost": 301.62,
-        "current_price": 430.510009765625,
-        "pct_change": 42.73
+        "current_price": 429.3999938964844,
+        "pct_change": 42.36
       },
       {
         "ticker": "NVO",
         "company_name": "Novo Nordisk A/S",
         "shares": 136,
         "avg_cost": 36.53,
-        "current_price": 40.56999969482422,
-        "pct_change": 11.06
+        "current_price": 40.66999816894531,
+        "pct_change": 11.33
       },
       {
         "ticker": "PG",
         "company_name": "Procter & Gamble Company (The)",
         "shares": 34,
         "avg_cost": 144.28,
-        "current_price": 173.72999572753906,
-        "pct_change": 20.41
+        "current_price": 173.05999755859375,
+        "pct_change": 19.95
       },
       {
         "ticker": "BABA",
         "company_name": "Alibaba Group Holding Limited",
         "shares": 40,
         "avg_cost": 122.41,
-        "current_price": 85.29000091552734,
-        "pct_change": -30.32
+        "current_price": 87.22000122070312,
+        "pct_change": -28.75
       }
     ],
-    "days_active": 269
+    "days_active": 270
   }
 }
