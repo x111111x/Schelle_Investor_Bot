@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T12:03:46.509891Z",
+  "generated_at": "2026-12-13T09:45:33.447289Z",
   "initial_capital": 50000.0,
   "snapshots": [
     {
@@ -520,7 +520,7 @@
     },
     {
       "date": "2026-03-25",
-      "total_value": 49513.42,
+      "total_value": 49513.41,
       "return_pct": -0.97,
       "spy_return": -1.82,
       "alpha": 0.85
@@ -632,21 +632,21 @@
     },
     {
       "date": "2026-04-10",
-      "total_value": 50830.74,
+      "total_value": 50830.73,
       "return_pct": 1.66,
       "spy_return": 1.57,
       "alpha": 0.09
     },
     {
       "date": "2026-04-11",
-      "total_value": 50830.74,
+      "total_value": 50830.73,
       "return_pct": 1.66,
       "spy_return": 1.57,
       "alpha": 0.09
     },
     {
       "date": "2026-04-12",
-      "total_value": 50830.74,
+      "total_value": 50830.73,
       "return_pct": 1.66,
       "spy_return": 1.57,
       "alpha": 0.09
@@ -674,28 +674,28 @@
     },
     {
       "date": "2026-04-16",
-      "total_value": 53350.56,
+      "total_value": 53350.55,
       "return_pct": 6.7,
       "spy_return": 4.89,
       "alpha": 1.81
     },
     {
       "date": "2026-04-17",
-      "total_value": 54031.75,
+      "total_value": 54031.74,
       "return_pct": 8.06,
       "spy_return": 6.16,
       "alpha": 1.9
     },
     {
       "date": "2026-04-18",
-      "total_value": 54031.75,
+      "total_value": 54031.74,
       "return_pct": 8.06,
       "spy_return": 6.16,
       "alpha": 1.9
     },
     {
       "date": "2026-04-19",
-      "total_value": 54031.75,
+      "total_value": 54031.74,
       "return_pct": 8.06,
       "spy_return": 6.16,
       "alpha": 1.9
@@ -877,28 +877,28 @@
     },
     {
       "date": "2026-05-15",
-      "total_value": 55151.67,
+      "total_value": 55151.68,
       "return_pct": 10.3,
       "spy_return": 10.49,
       "alpha": -0.19
     },
     {
       "date": "2026-05-16",
-      "total_value": 55151.67,
+      "total_value": 55151.68,
       "return_pct": 10.3,
       "spy_return": 10.49,
       "alpha": -0.19
     },
     {
       "date": "2026-05-17",
-      "total_value": 55151.67,
+      "total_value": 55151.68,
       "return_pct": 10.3,
       "spy_return": 10.49,
       "alpha": -0.19
     },
     {
       "date": "2026-05-18",
-      "total_value": 55221.47,
+      "total_value": 55221.46,
       "return_pct": 10.44,
       "spy_return": 10.42,
       "alpha": 0.02
@@ -1402,7 +1402,7 @@
     },
     {
       "date": "2026-07-29",
-      "total_value": 56219.26,
+      "total_value": 56219.25,
       "return_pct": 12.44,
       "spy_return": 9.32,
       "alpha": 3.12
@@ -2358,11 +2358,18 @@
       "return_pct": 10.95,
       "spy_return": 5.96,
       "alpha": 4.99
+    },
+    {
+      "date": "2026-12-13",
+      "total_value": 55476.05,
+      "return_pct": 10.95,
+      "spy_return": 5.96,
+      "alpha": 4.99
     }
   ],
   "kpis": {
     "start_date": "2026-03-17",
-    "end_date": "2026-12-12",
+    "end_date": "2026-12-13",
     "initial_capital": 50000.0,
     "current_value": 55476.05,
     "total_return_pct": 10.95,
@@ -2447,6 +2454,6 @@
         "pct_change": -28.75
       }
     ],
-    "days_active": 270
+    "days_active": 271
   }
 }
