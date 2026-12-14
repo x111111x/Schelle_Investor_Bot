@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:45:33.447289Z",
+  "generated_at": "2026-12-14T10:10:47.835294Z",
   "initial_capital": 50000.0,
   "snapshots": [
     {
@@ -674,7 +674,7 @@
     },
     {
       "date": "2026-04-16",
-      "total_value": 53350.55,
+      "total_value": 53350.56,
       "return_pct": 6.7,
       "spy_return": 4.89,
       "alpha": 1.81
@@ -877,28 +877,28 @@
     },
     {
       "date": "2026-05-15",
-      "total_value": 55151.68,
+      "total_value": 55151.67,
       "return_pct": 10.3,
       "spy_return": 10.49,
       "alpha": -0.19
     },
     {
       "date": "2026-05-16",
-      "total_value": 55151.68,
+      "total_value": 55151.67,
       "return_pct": 10.3,
       "spy_return": 10.49,
       "alpha": -0.19
     },
     {
       "date": "2026-05-17",
-      "total_value": 55151.68,
+      "total_value": 55151.67,
       "return_pct": 10.3,
       "spy_return": 10.49,
       "alpha": -0.19
     },
     {
       "date": "2026-05-18",
-      "total_value": 55221.46,
+      "total_value": 55221.47,
       "return_pct": 10.44,
       "spy_return": 10.42,
       "alpha": 0.02
@@ -961,7 +961,7 @@
     },
     {
       "date": "2026-05-27",
-      "total_value": 55452.84,
+      "total_value": 55452.85,
       "return_pct": 10.91,
       "spy_return": 12.18,
       "alpha": -1.27
@@ -1094,7 +1094,7 @@
     },
     {
       "date": "2026-06-15",
-      "total_value": 54886.76,
+      "total_value": 54886.75,
       "return_pct": 9.77,
       "spy_return": 12.84,
       "alpha": -3.07
@@ -1402,7 +1402,7 @@
     },
     {
       "date": "2026-07-29",
-      "total_value": 56219.25,
+      "total_value": 56219.26,
       "return_pct": 12.44,
       "spy_return": 9.32,
       "alpha": 3.12
@@ -2365,11 +2365,18 @@
       "return_pct": 10.95,
       "spy_return": 5.96,
       "alpha": 4.99
+    },
+    {
+      "date": "2026-12-14",
+      "total_value": 55476.05,
+      "return_pct": 10.95,
+      "spy_return": 5.96,
+      "alpha": 4.99
     }
   ],
   "kpis": {
     "start_date": "2026-03-17",
-    "end_date": "2026-12-13",
+    "end_date": "2026-12-14",
     "initial_capital": 50000.0,
     "current_value": 55476.05,
     "total_return_pct": 10.95,
@@ -2454,6 +2461,6 @@
         "pct_change": -28.75
       }
     ],
-    "days_active": 271
+    "days_active": 272
   }
 }
