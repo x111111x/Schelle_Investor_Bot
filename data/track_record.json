@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:40:12.326175Z",
+  "generated_at": "2026-12-22T03:24:53.652199Z",
   "initial_capital": 50000.0,
   "snapshots": [
     {
@@ -968,7 +968,7 @@
     },
     {
       "date": "2026-05-28",
-      "total_value": 55647.28,
+      "total_value": 55647.27,
       "return_pct": 11.29,
       "spy_return": 12.8,
       "alpha": -1.51
@@ -1318,21 +1318,21 @@
     },
     {
       "date": "2026-07-17",
-      "total_value": 56197.38,
+      "total_value": 56197.37,
       "return_pct": 12.39,
       "spy_return": 11.4,
       "alpha": 0.99
     },
     {
       "date": "2026-07-18",
-      "total_value": 56197.38,
+      "total_value": 56197.37,
       "return_pct": 12.39,
       "spy_return": 11.4,
       "alpha": 0.99
     },
     {
       "date": "2026-07-19",
-      "total_value": 56197.38,
+      "total_value": 56197.37,
       "return_pct": 12.39,
       "spy_return": 11.4,
       "alpha": 0.99
@@ -2417,20 +2417,27 @@
     },
     {
       "date": "2026-12-21",
-      "total_value": 55975.78,
-      "return_pct": 11.95,
-      "spy_return": 9.64,
-      "alpha": 2.31
+      "total_value": 56275.95,
+      "return_pct": 12.55,
+      "spy_return": 10.26,
+      "alpha": 2.29
+    },
+    {
+      "date": "2026-12-22",
+      "total_value": 56275.95,
+      "return_pct": 12.55,
+      "spy_return": 10.26,
+      "alpha": 2.29
     }
   ],
   "kpis": {
     "start_date": "2026-03-17",
-    "end_date": "2026-12-21",
+    "end_date": "2026-12-22",
     "initial_capital": 50000.0,
-    "current_value": 55975.78,
-    "total_return_pct": 11.95,
-    "spy_return_pct": 9.64,
-    "alpha_pct": 2.31,
+    "current_value": 56275.95,
+    "total_return_pct": 12.55,
+    "spy_return_pct": 10.26,
+    "alpha_pct": 2.29,
     "total_trades": 9,
     "closed_trades": 0,
     "win_rate": 0,
@@ -2442,74 +2449,74 @@
         "company_name": "Microsoft Corporation",
         "shares": 13,
         "avg_cost": 381.85,
-        "current_price": 452.1499938964844,
-        "pct_change": 18.41
+        "current_price": 458.760009765625,
+        "pct_change": 20.14
       },
       {
         "ticker": "UNH",
         "company_name": "UnitedHealth Group Incorporated",
         "shares": 18,
         "avg_cost": 275.59,
-        "current_price": 347.2799987792969,
-        "pct_change": 26.01
+        "current_price": 348.7300109863281,
+        "pct_change": 26.54
       },
       {
         "ticker": "SAP",
         "company_name": "SAP  SE",
         "shares": 28,
         "avg_cost": 175.8,
-        "current_price": 199.82000732421875,
-        "pct_change": 13.66
+        "current_price": 201.14999389648438,
+        "pct_change": 14.42
       },
       {
         "ticker": "META",
         "company_name": "Meta Platforms, Inc.",
         "shares": 8,
         "avg_cost": 593.66,
-        "current_price": 712.4600219726562,
-        "pct_change": 20.01
+        "current_price": 722.489990234375,
+        "pct_change": 21.7
       },
       {
         "ticker": "TSM",
         "company_name": "Taiwan Semiconductor Manufactur",
         "shares": 15,
         "avg_cost": 329.24,
-        "current_price": 355.05999755859375,
-        "pct_change": 7.84
+        "current_price": 358.0400085449219,
+        "pct_change": 8.75
       },
       {
         "ticker": "V",
         "company_name": "Visa Inc.",
         "shares": 16,
         "avg_cost": 301.62,
-        "current_price": 428.2099914550781,
-        "pct_change": 41.97
+        "current_price": 432.70001220703125,
+        "pct_change": 43.46
       },
       {
         "ticker": "NVO",
         "company_name": "Novo Nordisk A/S",
         "shares": 136,
         "avg_cost": 36.53,
-        "current_price": 38.4900016784668,
-        "pct_change": 5.37
+        "current_price": 38.13999938964844,
+        "pct_change": 4.41
       },
       {
         "ticker": "PG",
         "company_name": "Procter & Gamble Company (The)",
         "shares": 34,
         "avg_cost": 144.28,
-        "current_price": 174.27999877929688,
-        "pct_change": 20.79
+        "current_price": 173.05999755859375,
+        "pct_change": 19.95
       },
       {
         "ticker": "BABA",
         "company_name": "Alibaba Group Holding Limited",
         "shares": 40,
         "avg_cost": 122.41,
-        "current_price": 83.63999938964844,
-        "pct_change": -31.67
+        "current_price": 84.72000122070312,
+        "pct_change": -30.79
       }
     ],
-    "days_active": 279
+    "days_active": 280
   }
 }
