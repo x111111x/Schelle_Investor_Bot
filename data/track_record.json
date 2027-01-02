@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:47:39.960490Z",
+  "generated_at": "2027-01-02T02:46:26.570643Z",
   "initial_capital": 50000.0,
   "snapshots": [
     {
@@ -576,28 +576,28 @@
     },
     {
       "date": "2026-04-02",
-      "total_value": 49302.55,
+      "total_value": 49302.56,
       "return_pct": -1.39,
       "spy_return": -1.96,
       "alpha": 0.57
     },
     {
       "date": "2026-04-03",
-      "total_value": 49302.55,
+      "total_value": 49302.56,
       "return_pct": -1.39,
       "spy_return": -1.96,
       "alpha": 0.57
     },
     {
       "date": "2026-04-04",
-      "total_value": 49302.55,
+      "total_value": 49302.56,
       "return_pct": -1.39,
       "spy_return": -1.96,
       "alpha": 0.57
     },
     {
       "date": "2026-04-05",
-      "total_value": 49302.55,
+      "total_value": 49302.56,
       "return_pct": -1.39,
       "spy_return": -1.96,
       "alpha": 0.57
@@ -653,7 +653,7 @@
     },
     {
       "date": "2026-04-13",
-      "total_value": 51470.75,
+      "total_value": 51470.76,
       "return_pct": 2.94,
       "spy_return": 2.56,
       "alpha": 0.38
@@ -758,7 +758,7 @@
     },
     {
       "date": "2026-04-28",
-      "total_value": 54504.38,
+      "total_value": 54504.37,
       "return_pct": 9.01,
       "spy_return": 6.39,
       "alpha": 2.62
@@ -772,7 +772,7 @@
     },
     {
       "date": "2026-04-30",
-      "total_value": 54202.33,
+      "total_value": 54202.34,
       "return_pct": 8.4,
       "spy_return": 7.43,
       "alpha": 0.97
@@ -2498,11 +2498,18 @@
       "return_pct": 12.16,
       "spy_return": 9.04,
       "alpha": 3.12
+    },
+    {
+      "date": "2027-01-02",
+      "total_value": 56078.13,
+      "return_pct": 12.16,
+      "spy_return": 9.04,
+      "alpha": 3.12
     }
   ],
   "kpis": {
     "start_date": "2026-03-17",
-    "end_date": "2027-01-01",
+    "end_date": "2027-01-02",
     "initial_capital": 50000.0,
     "current_value": 56078.13,
     "total_return_pct": 12.16,
@@ -2587,6 +2594,6 @@
         "pct_change": -32.86
       }
     ],
-    "days_active": 290
+    "days_active": 291
   }
 }
